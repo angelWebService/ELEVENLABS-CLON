@@ -1,4 +1,5 @@
-# HISTORIAS DE USUARIO PROYECTO GENERACIÓN DE AUDIO CON IA
+# HISTORIAS DE USUARIO BASADAS EN FUNCIONALIDADES EXISTENTES
+## Proyecto: ElevenLabs Clone - Documentación de Features Implementadas
 
 ---
 
@@ -322,7 +323,20 @@ Modelo `GeneratedAudioClip`:
 
 ## ✅ Criterios de Aceptación
 
-### 1. 🔍 Backend
+### 1. 🔍 Endpoints de Autenticación
+
+**Archivo:** `src/app/api/auth/[...nextauth]/route.ts`
+
+- [ ] Endpoint `/api/auth/*` (NextAuth catch-all)
+- [ ] Manejo de callbacks de autenticación
+- [ ] Endpoints generados automáticamente:
+  - `/api/auth/signin` - Página de login
+  - `/api/auth/signout` - Cerrar sesión
+  - `/api/auth/session` - Obtener sesión actual
+  - `/api/auth/csrf` - Token CSRF
+  - `/api/auth/providers` - Listar providers
+
+### 2. 🔧 Backend
 
 **Archivo:** `src/server/auth.ts`
 
@@ -332,7 +346,7 @@ Modelo `GeneratedAudioClip`:
 - [ ] Sesiones persistentes
 - [ ] Middleware de autenticación
 
-### 2. 📊 Base de Datos
+### 3. 📊 Base de Datos
 
 **Archivo:** `prisma/schema.prisma`
 
@@ -347,7 +361,7 @@ Modelos Auth.js:
 - [ ] `Session` (sesiones activas)
 - [ ] `VerificationToken` (verificación email)
 
-### 3. 🎨 Interfaz
+### 4. 🎨 Interfaz
 
 **Archivos:**
 - `src/app/sign-in/page.tsx`
