@@ -1,5 +1,4 @@
-# HISTORIAS DE USUARIO BASADAS EN FUNCIONALIDADES EXISTENTES
-## Proyecto: ElevenLabs Clone - Documentación de Features Implementadas
+# HISTORIAS DE USUARIO PROYECTO GENERACIÓN DE AUDIO CON IA
 
 ---
 
